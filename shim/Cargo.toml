@@ -1,0 +1,10 @@
+[package]
+name = "git-signer-shim"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+ureq = { version = "3", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
